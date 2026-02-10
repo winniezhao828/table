@@ -1,0 +1,37 @@
+,category,subcategory,ID,Description,GeneRatio,BgRatio,pvalue,p.adjust,qvalue,geneID,Count
+hsa03050,Genetic Information Processing,Folding  sorting and degradation,hsa03050,Proteasome,7/58,46/8847,1.57E-08,1.57E-08,2.05E-06,PSMD14/PSMC6/PSMA4/PSMA3/PSMA2/PSMC2/PSMB1,7
+hsa04120,Genetic Information Processing,Folding  sorting and degradation,hsa04120,Ubiquitin mediated proteolysis,7/58,142/8847,3.59E-05,3.59E-05,0.001709733,ANAPC16/UBE2E1/UBA3/UBE2D1/RBX1/ANAPC10/CUL5,7
+hsa05017,Human Diseases,Neurodegenerative disease,hsa05017,Spinocerebellar ataxia,7/58,144/8847,3.93E-05,3.93E-05,0.001709733,PSMD14/PSMC6/PSMA4/PSMA3/PSMA2/PSMC2/PSMB1,7
+hsa04211,Organismal Systems,Aging,hsa04211,Longevity regulating pathway,5/58,90/8847,0.000291917,0.000291917,0.009525724,RPS6KB1/SIRT1/EIF4E/ATF2/ATG5,5
+hsa05020,Human Diseases,Neurodegenerative disease,hsa05020,Prion disease,8/58,278/8847,0.000420872,0.000420872,0.010986965,PSMD14/PSMC6/PSMA4/PSMA3/PSMA2/PSMC2/PSMB1/ATF2,8
+hsa04110,Cellular Processes,Cell growth and death,hsa04110,Cell cycle,6/58,158/8847,0.000554732,0.000554732,0.012067861,ANAPC16/STAG2/RB1/RBX1/ANAPC10/ORC4,6
+hsa05016,Human Diseases,Neurodegenerative disease,hsa05016,Huntington disease,8/58,311/8847,0.000882629,0.000882629,0.016458051,PSMD14/ACTR10/PSMC6/PSMA4/PSMA3/PSMA2/PSMC2/PSMB1,8
+hsa05131,Human Diseases,Infectious disease: bacterial,hsa05131,Shigellosis,7/58,249/8847,0.001135938,0.001135938,0.018533717,DIAPH1/RPS6KB1/ROCK1/UBE2D1/RBX1/ITGB1/ATG5,7
+hsa05012,Human Diseases,Neurodegenerative disease,hsa05012,Parkinson disease,7/58,271/8847,0.001850695,0.001850695,0.026840485,PSMD14/PSMC6/PSMA4/PSMA3/PSMA2/PSMC2/PSMB1,7
+hsa05014,Human Diseases,Neurodegenerative disease,hsa05014,Amyotrophic lateral sclerosis,8/58,371/8847,0.002707907,0.002707907,0.035345317,PSMD14/ACTR10/PSMC6/PSMA4/PSMA3/PSMA2/PSMC2/PSMB1,8
+hsa05166,Human Diseases,Infectious disease: viral,hsa05166,Human T-cell leukemia virus 1 infection,6/58,223/8847,0.003251566,0.003251566,0.038019149,ANAPC16/RB1/RAN/ANAPC10/ATF2/KAT2B,6
+hsa05010,Human Diseases,Neurodegenerative disease,hsa05010,Alzheimer disease,8/58,391/8847,0.003737526,0.003737526,0.038019149,NAE1/PSMD14/PSMC6/PSMA4/PSMA3/PSMA2/PSMC2/PSMB1,8
+hsa04810,Cellular Processes,Cell motility,hsa04810,Regulation of actin cytoskeleton,6/58,230/8847,0.003786585,0.003786585,0.038019149,DIAPH1/ROCK1/ITGB1/RGCC/PPP1R12A/PPP1CB,6
+hsa04213,Organismal Systems,Aging,hsa04213,Longevity regulating pathway - multiple species,3/58,62/8847,0.007691008,0.007691008,0.067529992,RPS6KB1/SIRT1/ATG5,3
+hsa03420,Genetic Information Processing,Replication and repair,hsa03420,Nucleotide excision repair,3/58,63/8847,0.008038416,0.008038416,0.067529992,RPA3/RBX1/POLE4,3
+hsa04814,Cellular Processes,Cell motility,hsa04814,Motor proteins,5/58,197/8847,0.009173446,0.009173446,0.067529992,DYNLT3/DYNLT1/DYNLL1/ACTR10/KIF2A,5
+hsa04611,Organismal Systems,Immune system,hsa04611,Platelet activation,4/58,126/8847,0.009200643,0.009200643,0.067529992,ROCK1/ITGB1/PPP1R12A/PPP1CB,4
+hsa05031,Human Diseases,Substance dependence,hsa05031,Amphetamine addiction,3/58,69/8847,0.010316661,0.010316661,0.067529992,SIRT1/ATF2/PPP1CB,3
+hsa04510,Cellular Processes,Cellular community - eukaryotes,hsa04510,Focal adhesion,5/58,203/8847,0.01036254,0.01036254,0.067529992,DIAPH1/ROCK1/ITGB1/PPP1R12A/PPP1CB,5
+hsa05205,Human Diseases,Cancer: overview,hsa05205,Proteoglycans in cancer,5/58,204/8847,0.010570557,0.010570557,0.067529992,RPS6KB1/ROCK1/ITGB1/PPP1R12A/PPP1CB,5
+hsa04622,Organismal Systems,Immune system,hsa04622,RIG-I-like receptor signaling pathway,3/58,72/8847,0.011582469,0.011582469,0.067529992,AZI2/DDX3X/ATG5,3
+hsa04910,Organismal Systems,Endocrine system,hsa04910,Insulin signaling pathway,4/58,138/8847,0.012548321,0.012548321,0.067529992,RPS6KB1/PRKAR2B/EIF4E/PPP1CB,4
+hsa04114,Cellular Processes,Cell growth and death,hsa04114,Oocyte meiosis,4/58,139/8847,0.012858114,0.012858114,0.067529992,ANAPC16/RBX1/ANAPC10/PPP1CB,4
+hsa05022,Human Diseases,Neurodegenerative disease,hsa05022,Pathways of neurodegeneration - multiple diseases,8/58,483/8847,0.012868818,0.012868818,0.067529992,PSMD14/ACTR10/PSMC6/PSMA4/PSMA3/PSMA2/PSMC2/PSMB1,8
+hsa04115,Cellular Processes,Cell growth and death,hsa04115,p53 signaling pathway,3/58,75/8847,0.012934172,0.012934172,0.067529992,CCNG2/MDM4/CCNG1,3
+hsa04136,Cellular Processes,Transport and catabolism,hsa04136,Autophagy - other,2/58,32/8847,0.018471148,0.018471148,0.092729647,ATG3/ATG5,2
+hsa04710,Organismal Systems,Environmental adaptation,hsa04710,Circadian rhythm,2/58,34/8847,0.020718208,0.020718208,0.100158198,RBX1/FBXL3,2
+hsa05222,Human Diseases,Cancer: specific types,hsa05222,Small cell lung cancer,3/58,93/8847,0.022887428,0.022887428,0.100482494,CKS2/RB1/ITGB1,3
+hsa03030,Genetic Information Processing,Replication and repair,hsa03030,DNA replication,2/58,36/8847,0.023073338,0.023073338,0.100482494,RPA3/POLE4,2
+hsa04022,Environmental Information Processing,Signal transduction,hsa04022,cGMP-PKG signaling pathway,4/58,166/8847,0.023139845,0.023139845,0.100482494,ROCK1/PPP1R12A/ATF2/PPP1CB,4
+hsa05132,Human Diseases,Infectious disease: bacterial,hsa05132,Salmonella infection,5/58,251/8847,0.023864592,0.023864592,0.100482494,HSP90AA1/DYNLT3/DYNLT1/DYNLL1/ACTR10,5
+hsa04350,Environmental Information Processing,Signal transduction,hsa04350,TGF-beta signaling pathway,3/58,108/8847,0.033625253,0.033625253,0.136142124,RPS6KB1/ROCK1/RBX1,3
+hsa04066,Environmental Information Processing,Signal transduction,hsa04066,HIF-1 signaling pathway,3/58,109/8847,0.034419803,0.034419803,0.136142124,RPS6KB1/RBX1/EIF4E,3
+hsa04914,Organismal Systems,Endocrine system,hsa04914,Progesterone-mediated oocyte maturation,3/58,111/8847,0.036038154,0.036038154,0.138350808,ANAPC16/HSP90AA1/ANAPC10,3
+hsa05169,Human Diseases,Infectious disease: viral,hsa05169,Epstein-Barr virus infection,4/58,203/8847,0.043660595,0.043660595,0.162824476,RB1/PSMD14/PSMC6/PSMC2,4
+hsa05203,Human Diseases,Cancer: overview,hsa05203,Viral carcinogenesis,4/58,205/8847,0.044989878,0.044989878,0.163121195,RB1/DDX3X/ATF2/KAT2B,4
